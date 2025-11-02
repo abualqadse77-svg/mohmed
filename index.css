@@ -1,0 +1,120 @@
+
+ul {
+    list-style: none;
+    background-color: rgba(39, 36, 38, 0.795);
+    text-align: center;
+    border-radius: 15px;
+    margin: 15px auto 30px auto;
+    padding: 20px;
+    width: 95%;
+}
+ul li {
+    display: inline-block;
+    padding: 10px 15px;
+}
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+ul li a:hover {
+    color: #f8df8b;
+}
+
+#Weeken {
+    border: 1px solid red;
+    border-radius: 15px;
+    background-image: url(./Senbosa.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 20px;
+    font-size: 17px;
+    text-align: center;
+}
+
+#im {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    display: block;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+section {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#new, #Book, #Hours {
+    flex: 1 1 300px;
+    max-width: 32%;
+    border: 1px solid rgb(250, 216, 142);
+    border-radius: 15px;
+    background: linear-gradient(to right, #f8df8b);
+    color: #000;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    font-size: 35px;
+    text-align: center;
+}
+h2 {
+    text-align: center;
+    font-size: 32px;
+}
+h3 {
+    text-align: center;
+    font-size: 30px;
+}
+h4 {
+    text-align: center;
+    font-size: 25px;
+}
+h6 {
+    font-size: 18px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+#img1 {
+    width: 70px;
+    height: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    #new, #Book, #Hours {
+        max-width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    ul li {
+        display: block;
+        margin: 8px 0;
+    }
+    section {
+        flex-direction: column;
+        align-items: center;
+    }
+    #new, #Book, #Hours {
+        max-width: 90%;
+    }
+    h1, h2, h3, h4 {
+        font-size: 24px;
+    }
+}
